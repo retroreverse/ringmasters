@@ -10,7 +10,7 @@ No window, no sound (SDL dummy drivers, DISPLAY unset).  Nothing but the batch r
 import os, subprocess, sys
 from pathlib import Path
 
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 MOUNTS = {
     'b': DEDOS / 'research/elwynor-rebuilds/ezeglobs/I/BC5',
     'i': DEDOS / 'research/dos-ico/toolchain/BC50',
